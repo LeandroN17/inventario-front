@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Gestión de Inventario</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Sistema de Gestión de Inventario</h1>
+
+    <div class="formulario">
+      <input type="text" id="nombre" placeholder="Nombre del producto" />
+      <input type="number" id="cantidad" placeholder="Cantidad" />
+      <input type="number" id="precio" placeholder="Precio" />
+      <button onclick="guardar()">Guardar producto</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Precio</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody id="tabla"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>
